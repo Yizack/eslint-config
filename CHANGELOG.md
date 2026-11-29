@@ -1,6 +1,22 @@
 # Changelog
 
 
+## v0.0.7
+
+[compare changes](https://github.com/Yizack/eslint-config/compare/v0.0.6...v0.0.7)
+
+### 🩹 Fixes
+
+- **stylistic:** Replace deprecated rules ([cc5497c](https://github.com/Yizack/eslint-config/commit/cc5497c))
+
+### 🤖 CI
+
+- Drop corepack and migrate actions to use `pnpm/setup` ([39ab50e](https://github.com/Yizack/eslint-config/commit/39ab50e))
+
+### ❤️ Contributors
+
+- Yizack Rangel ([@Yizack](https://github.com/Yizack))
+
 ## v0.0.6
 
 [compare changes](https://github.com/Yizack/eslint-config/compare/v0.0.5...v0.0.6)
